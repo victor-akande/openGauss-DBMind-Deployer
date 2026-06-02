@@ -1,0 +1,1 @@
+{"name":"openGauss DBMind Deployer","description":"An interactive orchestration and diagnostic dashboard to configure, simulate, download, and troubleshoot deployment scripts for the openGauss DBMind tool on AMD64 and AARCH64 platforms.","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
